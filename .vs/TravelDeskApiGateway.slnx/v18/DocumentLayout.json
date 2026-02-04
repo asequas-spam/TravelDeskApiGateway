@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\abishek.arun\\Desktop\\training\\TravelDeskApiGateway\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C995B4-6B83-4A39-BD0D-1B9719757806}|TravelDeskApiGateway\\TravelDeskApiGateway.csproj|c:\\users\\abishek.arun\\desktop\\training\\traveldeskapigateway\\traveldeskapigateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A9C995B4-6B83-4A39-BD0D-1B9719757806}|TravelDeskApiGateway\\TravelDeskApiGateway.csproj|solutionrelative:traveldeskapigateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C995B4-6B83-4A39-BD0D-1B9719757806}|TravelDeskApiGateway\\TravelDeskApiGateway.csproj|c:\\users\\abishek.arun\\desktop\\training\\traveldeskapigateway\\traveldeskapigateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9C995B4-6B83-4A39-BD0D-1B9719757806}|TravelDeskApiGateway\\TravelDeskApiGateway.csproj|solutionrelative:traveldeskapigateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\abishek.arun\\Desktop\\training\\TravelDeskApiGateway\\TravelDeskApiGateway\\Program.cs",
+              "RelativeDocumentMoniker": "TravelDeskApiGateway\\Program.cs",
+              "ToolTip": "C:\\Users\\abishek.arun\\Desktop\\training\\TravelDeskApiGateway\\TravelDeskApiGateway\\Program.cs",
+              "RelativeToolTip": "TravelDeskApiGateway\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T09:00:11.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ocelot.json",
+              "DocumentMoniker": "C:\\Users\\abishek.arun\\Desktop\\training\\TravelDeskApiGateway\\TravelDeskApiGateway\\Ocelot.json",
+              "RelativeDocumentMoniker": "TravelDeskApiGateway\\Ocelot.json",
+              "ToolTip": "C:\\Users\\abishek.arun\\Desktop\\training\\TravelDeskApiGateway\\TravelDeskApiGateway\\Ocelot.json",
+              "RelativeToolTip": "TravelDeskApiGateway\\Ocelot.json",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-04T08:56:19.614Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

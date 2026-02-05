@@ -55,6 +55,46 @@
       ],
       "Priority": 1
     },
+    // ======= Documents =======
+    {
+      "DownstreamPathTemplate": "/api/Documents/upload",
+      "UpstreamPathTemplate": "/documents/upload",
+      "DownstreamScheme": "https",
+      "UpstreamHttpMethod": [ "POST" ],
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 7242
+        }
+      ],
+      "Priority": 1
+    },
+    {
+      "DownstreamPathTemplate": "/api/Documents/{id}",
+      "UpstreamPathTemplate": "/documents/{id}",
+      "DownstreamScheme": "https",
+      "UpstreamHttpMethod": [ "GET", "DELETE" ],
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 7242
+        }
+      ],
+      "Priority": 1
+    },
+    {
+      "DownstreamPathTemplate": "/api/Documents/byrequest/{requestId}",
+      "UpstreamPathTemplate": "/documents/byrequest/{requestId}",
+      "DownstreamScheme": "https",
+      "UpstreamHttpMethod": [ "GET" ],
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 7242
+        }
+      ],
+      "Priority": 1
+    },
 
     // ======= Travel Requests collection =======
     {
